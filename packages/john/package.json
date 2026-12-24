@@ -1,0 +1,21 @@
+
+{
+  "name": "john",
+  "version": "1.0.0",
+  "description": "Password auditing and hash security testing",
+  "author": "Calinux Team",
+  "license": "GPL-2.0",
+  "architecture": ["arm64-v8a"],
+  "type": "native",
+  "status": "requires-android-build",
+  "entrypoint": "john",
+  "dependencies": [],
+  "install": {
+    "method": "extract",
+    "source": "john-arm64.tar.gz"
+  },
+  "commands": ["john"],
+  "permissions": {
+    "root_required": false
+  }
+}
