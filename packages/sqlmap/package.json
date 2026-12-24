@@ -1,0 +1,22 @@
+
+{
+  "name": "sqlmap",
+  "version": "1.0.0",
+  "description": "Automated SQL injection testing tool",
+  "author": "Calinux Team",
+  "license": "GPL-2.0",
+  "architecture": ["all"],
+  "type": "python",
+  "status": "requires-python-runtime",
+  "entrypoint": "sqlmap.py",
+  "dependencies": ["python"],
+  "install": {
+    "method": "source",
+    "source": "https://github.com/sqlmapproject/sqlmap.git"
+  },
+  "commands": ["sqlmap"],
+  "permissions": {
+    "root_required": false,
+    "authorized_testing_only": true
+  }
+}
