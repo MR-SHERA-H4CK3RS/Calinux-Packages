@@ -1,0 +1,22 @@
+
+{
+  "name": "nikto",
+  "version": "1.0.0",
+  "description": "Web server security scanner",
+  "author": "Sullo",
+  "license": "GPL-2.0",
+  "architecture": ["all"],
+  "type": "perl",
+  "status": "requires-perl-runtime",
+  "entrypoint": "nikto.pl",
+  "dependencies": ["perl"],
+  "install": {
+    "method": "source",
+    "source": "https://github.com/sullo/nikto.git"
+  },
+  "commands": ["nikto"],
+  "permissions": {
+    "root_required": false,
+    "authorized_testing_only": true
+  }
+}
