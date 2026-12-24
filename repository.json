@@ -1,0 +1,51 @@
+
+{
+  "name": "Calinux Official Repository",
+  "id": "calinux-main",
+  "description": "Official packages for Calinux Android Linux Environment",
+  "repository_version": 1,
+  "packages": [
+    {
+      "name": "hello",
+      "version": "1.0.0",
+      "description": "First Calinux test package",
+      "category": "core",
+      "manifest": "packages/hello/package.json"
+    },
+    {
+      "name": "grep",
+      "version": "1.0.0",
+      "description": "Search text in files",
+      "category": "core",
+      "manifest": "packages/grep/package.json"
+    },
+    {
+      "name": "nmap",
+      "version": "1.0.0",
+      "description": "Network discovery and auditing",
+      "category": "security",
+      "manifest": "packages/nmap/package.json"
+    },
+    {
+      "name": "john",
+      "version": "1.0.0",
+      "description": "Password security auditing",
+      "category": "security",
+      "manifest": "packages/john/package.json"
+    },
+    {
+      "name": "sqlmap",
+      "version": "1.0.0",
+      "description": "SQL injection testing",
+      "category": "security",
+      "manifest": "packages/sqlmap/package.json"
+    },
+    {
+      "name": "nikto",
+      "version": "1.0.0",
+      "description": "Web server security scanner",
+      "category": "security",
+      "manifest": "packages/nikto/package.json"
+    }
+  ]
+}
