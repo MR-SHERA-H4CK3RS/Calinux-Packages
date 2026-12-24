@@ -1,0 +1,17 @@
+
+{
+  "name": "hello",
+  "version": "1.0.0",
+  "description": "First official Calinux test package",
+  "author": "Calinux Team",
+  "license": "MIT",
+  "architecture": ["all"],
+  "type": "script",
+  "entrypoint": "hello.sh",
+  "dependencies": [],
+  "install": {
+    "method": "copy",
+    "source": "hello.sh"
+  },
+  "commands": ["hello"]
+}
