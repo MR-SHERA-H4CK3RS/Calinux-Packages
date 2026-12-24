@@ -1,0 +1,22 @@
+
+{
+  "name": "nmap",
+  "version": "1.0.0",
+  "description": "Network discovery and security auditing",
+  "author": "Calinux Team",
+  "license": "NPSL",
+  "architecture": ["arm64-v8a"],
+  "type": "native",
+  "status": "requires-android-build",
+  "entrypoint": "nmap",
+  "dependencies": [],
+  "install": {
+    "method": "extract",
+    "source": "nmap-arm64.tar.gz"
+  },
+  "commands": ["nmap"],
+  "permissions": {
+    "root_required": false,
+    "limitations": "Some scan methods require privileges unavailable on non-root Android."
+  }
+}
