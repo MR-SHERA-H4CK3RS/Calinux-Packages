@@ -1,0 +1,17 @@
+
+{
+  "name": "grep",
+  "version": "1.0.0",
+  "description": "Search for text patterns in files",
+  "author": "Calinux Team",
+  "license": "MIT",
+  "architecture": ["all"],
+  "type": "python",
+  "entrypoint": "grep.py",
+  "dependencies": [],
+  "install": {
+    "method": "copy",
+    "source": "grep.py"
+  },
+  "commands": ["grep"]
+}
